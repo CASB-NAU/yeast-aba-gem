@@ -1,0 +1,108 @@
+LOCUS       YlABA1_translation         509 aa            linear   UNA 13-JUL-2026
+DEFINITION  YlABA1 translation.
+ACCESSION   geneious|urn:local:
+VERSION     geneious|urn:local:.:7x-kuqzlbk:0
+KEYWORDS    .
+SOURCE
+  ORGANISM  .
+FEATURES             Location/Qualifiers
+     CDS             1..>509
+                     /created_by="wpp"
+                     /label="YlABA1"
+ORIGIN
+        1 msnsilnlgs facllslgsi vlwytisavl awyplrkipa psflatfsyl wlakttysgk
+       61 qywiqrdlhk kygplvrigp tdiitddpei ikkissarss hrrgdwyltg rfnpyydnmf
+      121 tmlepgphak akartaaays grdmpdlevg vnaqlqtlig lmrskyasnt vkphqplldl
+      181 gqvscfftmd vitrlafgee fgylkeetdq ygflgevrel wprmstsadt pwirkflfsp
+      241 pflkvlgpkp tdktgfgalm avaehhvgkr fapdakkked mlgsfirhgl nqqecevegl
+      301 fmivagtest asairstlvh vmtcprvyqk lkteinlave egkvsspikl eeakllpflq
+      361 aviyegirmr ppllglfpki vpdggeefhg mfipagtaic mntssllrst alfgddaevy
+      421 rperfmelek skrgemernv elafgygqym cvgktvafme lnksifeilr afdlqllspa
+      481 kpcdvlsygi flesnmlvkv tesegteyk
+//
+LOCUS       YlABA2_translation         527 aa            linear   UNA 13-JUL-2026
+DEFINITION  YlABA2 translation.
+ACCESSION   geneious|urn:local:
+VERSION     geneious|urn:local:.:7x-kuqzlbk:1
+KEYWORDS    .
+SOURCE
+  ORGANISM  .
+FEATURES             Location/Qualifiers
+     CDS             1..>527
+                     /created_by="wpp"
+                     /label="YlABA2"
+ORIGIN
+        1 mllsikdlse kyimlldvkd lstlkttvav lvtvaliaqv lwkiffhpls afpgpwfnri
+       61 seipgswvia tgkqhsyyrk lhekygpvvr vapnelsfig drawddiygv qkkgpnfeks
+      121 pifigavspl dgqtgislap neahtrqrra lahvfsntal lqqeeimrsh vdklvgqlkk
+      181 tiaenrpinf snwytyttfd mmgdlcfaep fgcldqggat ewstsvinvf ksaawdqsir
+      241 rvagvntwlq klmvkllips kaanwrkvhf qnsrektlrr ladgnrehkd fiyhilknke
+      301 aknslsetei ilnmvllisa gtettasllt gwtyficthp evykrltdei rgrfnseqdi
+      361 twetvkdlpy lhatlsealr lyspapanqq rivppggsvi dghfvpgktt vavapwaain
+      421 sslnfkdpqk fiperwlgde rfvndklnas qpfslgprgc igknlsffem rlitsrllwn
+      481 fdvslvttge hgetnklwdm dgagkymkvy qtwnkpdmwv mlkevpr
+//
+LOCUS       YlABA3_translation         440 aa            linear   UNA 13-JUL-2026
+DEFINITION  YlABA3 translation.
+ACCESSION   geneious|urn:local:
+VERSION     geneious|urn:local:.:7x-kuqzlbk:2
+KEYWORDS    .
+SOURCE
+  ORGANISM  .
+FEATURES             Location/Qualifiers
+     CDS             1..>440
+                     /created_by="wpp"
+                     /label="YlABA3"
+ORIGIN
+        1 mqqvitqtlv ddrfiqisds kkseglatds tkrqsqeqpi hdkdpikaat aamaatplvk
+       61 ehqdtwyypp diandlqsin lpaelkgeif acaweytrcv ipnytnwnry vafmriiimg
+      121 iiaefrgemv dvtasnnllg ydldatlaal fegtpghkem areyktflli tadkaserrd
+      181 gelfrryvna laqsprhwfr mrdcdalarf tiasalacnd lddiwftedq feilteigdt
+      241 lydavafykh raegetnstf aympedlrik aysecreilw aldaawarnp klanvinfvr
+      301 ffggpihmmm rryrfveenl tigksetdkv vdqtrknfkl wnrvdankrs vlntqrykal
+      361 iarseelmfp glaeflemgg dgicdkckyr esygaelshq fggvelcsec rlswrkylec
+      421 fveratkvfp elkthfevpv
+//
+LOCUS       YlABA4_translation         258 aa            linear   UNA 13-JUL-2026
+DEFINITION  YlABA4 translation.
+ACCESSION   geneious|urn:local:
+VERSION     geneious|urn:local:.:7x-kuqzlbk:3
+KEYWORDS    .
+SOURCE
+  ORGANISM  .
+FEATURES             Location/Qualifiers
+     CDS             1..>258
+                     /created_by="wpp"
+                     /label="YlABA4"
+ORIGIN
+        1 mssqpftnkv ialtgsasgi gletakllas rgarlsladi qedklkelqa qleseyyvdv
+       61 ittkvdvrkf geveawinkt idnfgkldgs anlagvapes iglkgiveqd ldewefvlgv
+      121 nltgtmnslk aqlkvmanng sivnassirg ltgaaknasy ssakhgiigl trtaakevgg
+      181 kgirvnaicp gristpmlkt aensiglhlq pgsanyppia lgrdgeakev aqlvafllsd
+      241 estyisgadi sidggwrc
+//
+LOCUS       YlCPR1_translation         692 aa            linear   UNA 13-JUL-2026
+DEFINITION  YlCPR1 translation.
+ACCESSION   geneious|urn:local:
+VERSION     geneious|urn:local:.:7x-kuqzlbk:4
+KEYWORDS    .
+SOURCE
+  ORGANISM  .
+FEATURES             Location/Qualifiers
+     CDS             1..>692
+                     /created_by="wpp"
+                     /label="YlCPR1"
+ORIGIN
+        1 mggqldvldi vvlgvlalgt iayftkgkyw gvvkdpyats yaatngnkpa ktrnitekmd
+       61 esnkncvvfy gsqtgtaedy asrlakegks rfgletmvad ledydydtld tfgedkvaif
+      121 vlatygegep tdnavdfyey fmnedvefss gekslanlkf vafglgnnty ehynsmvrnv
+      181 tkafeklgat rigeagegdd gagtmeedfl awkdpmwtal aekmglqere avfepvfait
+      241 dreeltkdss evylgepnkm hlegtskgpy nahnpyiapi seskelftvk drnclhleid
+      301 isgsnlsyqt gdhiavwptn agrevdrfld vtglsskkds vitvkaldst akvpfptptt
+      361 ydaivryhme icapvsrqfl atlaafapnd aikaemeklg gdkdyfhqki snnylniaqv
+      421 lqevggqekw saipfsafie glgkiqpryy sisssslvqk kkisitavve stdipgrtda
+      481 lkgvttnyll alkqkqhgde hpdphgltye itgprnkydg ihvpvhvrhs nfklpsdpsk
+      541 pvimigpgtg vapfrafvqe raaqakagen vgrtilffgc rkstedfmyk dewkeyeeal
+      601 gdkfslitaf sregkekvyv qhrlkehake indllmqksy fyvcgdaanm arevntvlgq
+      661 iiseqrgipe skaedivksm rsanqyqedv ws
+//

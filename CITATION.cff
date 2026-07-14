@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "yeast-ABA-GEM: a genome-scale metabolic model of an abscisic-acid-producing Saccharomyces cerevisiae"
+message: "If you use this model, please cite the base Yeast9 model and the ABA-pathway references listed below."
+type: dataset
+version: 1.0.0
+license: CC-BY-4.0
+authors:
+  - name: "Center of Agricultural Synthetic Biology, Nanjing Agricultural University"
+repository-code: "https://github.com/CASB-NAU/yeast-aba-gem"
+date-released: 2026-07-14
+references:
+  - type: article
+    title: "Yeast9: a consensus genome-scale metabolic model for Saccharomyces cerevisiae"
+    journal: "Molecular Systems Biology"
+    year: 2024
+    doi: 10.1038/s44320-024-00060-7
+  - type: article
+    title: "Production of abscisic acid in the oleaginous yeast Yarrowia lipolytica"
+    journal: "FEMS Yeast Research"
+    volume: 22
+    issue: 1
+    year: 2022
+    doi: 10.1093/femsyr/foac015

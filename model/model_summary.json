@@ -1,0 +1,71 @@
+{
+  "model_id": "yeastGEM_ABA_v1",
+  "base": "Yeast9 v9.1.0",
+  "chassis": "BY4742",
+  "reactions": 4107,
+  "metabolites": 2752,
+  "genes": 1148,
+  "added_reactions": [
+    {
+      "id": "ABA_BcABA3",
+      "eqn": "FPP -> alpha-IE + PPi",
+      "gene": "YlABA3",
+      "balanced": true
+    },
+    {
+      "id": "ABA_BcABA12_CPR",
+      "eqn": "alpha-IE + 5 O2 + 5 NADPH + 5 H+ -> DH-a-IAA + 6 H2O + 5 NADP+",
+      "gene": "YlABA1 and YlABA2 and YlCPR1",
+      "balanced": true
+    },
+    {
+      "id": "ABA_BcABA4",
+      "eqn": "DH-a-IAA + NAD+ -> ABA + NADH + H+",
+      "gene": "YlABA4",
+      "balanced": true
+    },
+    {
+      "id": "ABA_transport",
+      "eqn": "ABA[c] -> ABA[e]",
+      "gene": "(non-enzymatic/transport)"
+    },
+    {
+      "id": "EX_ABA_e",
+      "eqn": "ABA[e] ->",
+      "gene": "exchange"
+    }
+  ],
+  "added_metabolites": [
+    "s_ABA_IE_c (C15H24)",
+    "s_ABA_DHIAA_c (C15H22O4)",
+    "s_ABA_c (C15H20O4)",
+    "s_ABA_e (C15H20O4)"
+  ],
+  "heterologous_genes": [
+    "YlABA1",
+    "YlABA2",
+    "YlABA3",
+    "YlABA4",
+    "YlCPR1"
+  ],
+  "overexpression_targets_native": {
+    "ERG10": "YPL028W",
+    "ERG13": "YML126C",
+    "ERG12": "YMR208W",
+    "ERG8": "YMR220W",
+    "ERG19": "YNR043W",
+    "IDI1": "YPL117C",
+    "HMG1/tHMG1": "YML075C"
+  },
+  "knockout": {
+    "GAL80": "YML051W",
+    "in_metabolic_model": false,
+    "note": "regulatory gene; no metabolic reaction; cannot be represented as reaction removal in GEM"
+  },
+  "fba": {
+    "growth_per_h": 0.08094,
+    "max_theoretical_ABA_mmol_gDW_h": 0.18462,
+    "ABA_at_90pct_growth": 0.02314
+  },
+  "notes": "Overexpression of native MVA/FPP genes cannot be captured in constraint-based FBA without enzyme constraints; use ecModel (GECKO) for OE-quantitative predictions. Pathway: Botrytis cinerea 'direct' route from FPP (see CITATION.cff for references)."
+}
